@@ -1,0 +1,5 @@
+1. Should we consider only user-owned repositories or all repos the user contributed to?
+2. What time window defines "recent" — last 30 days (as per GitHub API) or a custom range?
+3. If a user has no recent public activity, should we show older data (e.g., repo pushed_at) or just report none?
+4. Are we expected to persist data (e.g., caching ETag) or just fetch live results each time?
+5. Should the output be in JSON, text, or a formatted console report?

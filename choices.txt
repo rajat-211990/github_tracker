@@ -1,0 +1,10 @@
+1. Chose Python for clarity and readability.
+2. Used GitHub’s public REST API without authentication to meet requirement (no token needed).
+3. Implemented pagination manually (per_page=100, up to 300 events) based on API docs.
+4. Added fallback to global /events endpoint for users with no recent activity.
+5. Chose simple console output instead of a UI, as task emphasized program logic.
+6. Used requests library (lightweight, built-in familiarity).
+7. Kept test suite minimal (3 live API calls) to avoid rate-limit issues.
+8. Report “No recent public events” instead of older data, to stay aligned with GitHub’s 30-day event window.
+9. Didn’t cache ETag responses (out of scope for 2-hour task, but noted for improvement).
+10. Avoided multi-threading/API parallelism to keep code easy to review and reliable.
